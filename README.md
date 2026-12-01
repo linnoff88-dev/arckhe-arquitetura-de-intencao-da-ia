@@ -1,50 +1,39 @@
-# Arquitetura de IntenêÂ§êÂ£o da IA ê¢â¬â MêÂ©todo JARVIS
+[![arckhe-arquitetura-de-intencao-da-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+# Arquitetura de Intenção da IA — Método JARVIS
 
+Curso presencial de 3 dias que forma **arquitetos de soluções com IA** dentro das empresas.
+Não é sobre "usar IA" nem virar programador: é sobre construir a infraestrutura — mental,
+técnica e estratégica — onde a IA opera com propósito.
 
-Curso presencial de 3 dias que forma **arquitetos de soluêÂ§êÂµes com IA** dentro das empresas.
-NêÂ£o êÂ© sobre "usar IA" nem virar programador: êÂ© sobre construir a infraestrutura ê¢â¬â mental,
-têÂ©cnica e estratêÂ©gica ê¢â¬â onde a IA opera com propêÂ³sito.
-
-> Em trêÂªs dias, vocêÂª deixa de operar prompts e passa a desenhar soluêÂ§êÂµes de IA para
-> problemas reais da empresa. O futuro nêÂ£o pertence a quem sabe pedir melhor, e sim a
+> Em três dias, você deixa de operar prompts e passa a desenhar soluções de IA para
+> problemas reais da empresa. O futuro não pertence a quem sabe pedir melhor, e sim a
 > quem sabe estruturar melhor.
 
 ## Estrutura
 
-- **Dia 1 êÂ· Infraestrutura e Mentalidade** (5 mêÂ³dulos) ê¢â¬â a virada de mentalidade, a
-  metêÂ¡fora do Jarvis, pastas/terminal/versionamento, publicaêÂ§êÂ£o e canais de entrada e saêÂ­da.
-- **Dia 2 êÂ· ConstruêÂ§êÂ£o do Jarvis** (7 mêÂ³dulos) ê¢â¬â alma (identidade/limites), serviêÂ§os,
-  agentes, habilidades, memêÂ³ria, muros de seguranêÂ§a e ferramentas.
-- **Dia 3 êÂ· SoluêÂ§êÂ£o Real na Empresa** (6 mêÂ³dulos) ê¢â¬â a intenêÂ§êÂ£o no centro, mapear o
-  problema, desenhar a arquitetura, protêÂ³tipo, medir resultado e evoluêÂ§êÂ£o.
+- **Dia 1 · Infraestrutura e Mentalidade** (5 módulos) — a virada de mentalidade, a
+  metáfora do Jarvis, pastas/terminal/versionamento, publicação e canais de entrada e saída.
+- **Dia 2 · Construção do Jarvis** (7 módulos) — alma (identidade/limites), serviços,
+  agentes, habilidades, memória, muros de segurança e ferramentas.
+- **Dia 3 · Solução Real na Empresa** (6 módulos) — a intenção no centro, mapear o
+  problema, desenhar a arquitetura, protótipo, medir resultado e evolução.
 
-**18 mêÂ³dulos êÂ· 111 seêÂ§êÂµes.**
+**18 módulos · 111 seções.**
 
 ## Como acessar
 
-Site estêÂ¡tico (HTML + Tailwind via CDN + JavaScript inline), sem build, sem backend.
+Site estático (HTML + Tailwind via CDN + JavaScript inline), sem build, sem backend.
 
-**Publicado em: https://linnoff88-dev.github.io/
+**Publicado em: https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/**
 
 Ou abra `index.html` localmente.
 
-A camada de aprendizagem (progresso por seêÂ§êÂ£o, marcar como lido, dêÂºvidas, anotaêÂ§êÂµes no
-texto, painel "minha jornada", temas de leitura e preferêÂªncias) roda 100% no navegador ê¢â¬â
-seus dados ficam apenas no seu dispositivo (`localStorage`). êâ° enhancement progressivo:
-se o JavaScript falhar, o conteêÂºdo continua legêÂ­vel.
+A camada de aprendizagem (progresso por seção, marcar como lido, dúvidas, anotações no
+texto, painel "minha jornada", temas de leitura e preferências) roda 100% no navegador —
+seus dados ficam apenas no seu dispositivo (`localStorage`). É enhancement progressivo:
+se o JavaScript falhar, o conteúdo continua legível.
 
 ---
 
-Formato ARCKHê AI v2 êÂ· [ARCKHê AI](https://ARCKHê AI)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Formato ARCKHÉ AI v2 · [https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia](https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia)
