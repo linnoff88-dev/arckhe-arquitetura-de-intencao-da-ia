@@ -5,28 +5,28 @@
 <link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="jarvis" name="ARCKHê-course"/>
+<meta content="jarvis" name="ARCKHÉ-course"/>
 <!-- 1) ANTI-FOUC (REL = "../..") -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHê.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHê-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHê-dark':{dark:true,attr:null,cs:'dark'}, 'claro':{dark:false,attr:null,cs:'light'}, 'sepia':{dark:false,attr:'sepia',cs:'light'}, 'foco':{dark:null,attr:'foco',cs:null}, 'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'}, 'claro':{dark:false,attr:null,cs:'light'}, 'sepia':{dark:false,attr:'sepia',cs:'light'}, 'foco':{dark:null,attr:'foco',cs:null}, 'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'emerald');
       var s = html.style; var scale = (+p.fontScale||100);
-      s.setProperty('--ARCKHê-font-scale', (scale/100).toString()); s.setProperty('font-size', scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString()); s.setProperty('font-size', scale+'%');
       s.setProperty('--measure', (+p.lineWidth||68)+'ch'); s.setProperty('--lh-body', (+p.leading||1.7).toString());
       var fam = p.font==='system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font==='leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -37,7 +37,7 @@
   })();
   </script>
 <!-- 2) Manifesto (identico em TODAS as paginas) -->
-<script data-ARCKHê-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "jarvis",
     "tracks": [
@@ -132,9 +132,9 @@
     .toc-link.is-active { color: #60a5fa; font-weight: 600; }
     html:not(.dark) .toc-link.is-active { color: #2563eb; }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
 <!-- NAV COMPLETO -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
@@ -145,7 +145,7 @@
 <span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Arquitetura de IntenêÂ§êÂ£o</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHê AI" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -154,46 +154,46 @@
 <span class="sm:hidden">D2</span><span class="hidden sm:inline">Dia 2</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">D3</span><span class="hidden sm:inline">Dia 3</span></a>
-<button class="ml-1 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-sm font-medium text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHê-journey-open="" title="Minha jornada" type="button">
+<button class="ml-1 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-sm font-medium text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
 <span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Jornada</span>
-<span class="ARCKHê-journey-badge hidden" data-count="0" data-ARCKHê-journey-badge=""></span>
+<span class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
 </button>
 <div class="appearance-anchor">
-<button aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors text-neutral-300" data-ARCKHê-appearance-toggle="[data-ARCKHê-appearance]" title="AparêÂªncia e leitura" type="button"><span aria-hidden="true">ê¢ââ</span></button>
-<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="">
-<div aria-label="Tema" class="ARCKHê-segment" role="group">
-<button data-ARCKHê-set-theme="ARCKHê-dark" type="button">Escuro</button>
-<button data-ARCKHê-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHê-set-theme="sepia" type="button">SêÂ©pia</button>
-<button data-ARCKHê-set-theme="foco" type="button">Foco</button>
-<button data-ARCKHê-set-theme="contraste" type="button">Alto contraste</button>
+<button aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors text-neutral-300" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="AparêÂªncia e leitura" type="button"><span aria-hidden="true">ê¢ââ</span></button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="">
+<div aria-label="Tema" class="ARCKHÉ-segment" role="group">
+<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button>
+<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
+<button data-ARCKHÉ-set-theme="sepia" type="button">SêÂ©pia</button>
+<button data-ARCKHÉ-set-theme="foco" type="button">Foco</button>
+<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fonte" class="ARCKHê-segment" role="group">
-<button data-ARCKHê-set-font="inter" type="button">Inter</button>
-<button data-ARCKHê-set-font="system" type="button">Sistema</button>
-<button data-ARCKHê-set-font="leitura" type="button">Leitura</button>
+<div aria-label="Fonte" class="ARCKHÉ-segment" role="group">
+<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
+<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
+<button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button>
 </div>
-<div aria-label="Tamanho do texto" class="ARCKHê-segment" role="group">
-<button data-ARCKHê-set-fontscale="100" type="button">A</button>
-<button data-ARCKHê-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHê-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamanho do texto" class="ARCKHÉ-segment" role="group">
+<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
+<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
+<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Largura da linha" class="ARCKHê-segment" role="group">
-<button data-ARCKHê-set-linewidth="60" type="button">Estreito</button>
-<button data-ARCKHê-set-linewidth="68" type="button">MêÂ©dio</button>
-<button data-ARCKHê-set-linewidth="75" type="button">Largo</button>
+<div aria-label="Largura da linha" class="ARCKHÉ-segment" role="group">
+<button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button>
+<button data-ARCKHÉ-set-linewidth="68" type="button">MêÂ©dio</button>
+<button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button>
 </div>
-<div aria-label="Entrelinha" class="ARCKHê-segment" role="group">
-<button data-ARCKHê-set-leading="1.45" type="button">Compacto</button>
-<button data-ARCKHê-set-leading="1.7" type="button">ConfortêÂ¡vel</button>
+<div aria-label="Entrelinha" class="ARCKHÉ-segment" role="group">
+<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
+<button data-ARCKHÉ-set-leading="1.7" type="button">ConfortêÂ¡vel</button>
 </div>
-<div aria-label="Cor de acento" class="ARCKHê-accent-grid" role="group">
-<button data-ARCKHê-set-accent="emerald" title="Esmeralda" type="button"></button>
-<button data-ARCKHê-set-accent="blue" title="Azul" type="button"></button>
-<button data-ARCKHê-set-accent="purple" title="Roxo" type="button"></button>
-<button data-ARCKHê-set-accent="amber" title="êâmbar" type="button"></button>
-<button data-ARCKHê-set-accent="teal" title="Teal" type="button"></button>
-<button data-ARCKHê-set-accent="rose" title="Rosa" type="button"></button>
+<div aria-label="Cor de acento" class="ARCKHÉ-accent-grid" role="group">
+<button data-ARCKHÉ-set-accent="emerald" title="Esmeralda" type="button"></button>
+<button data-ARCKHÉ-set-accent="blue" title="Azul" type="button"></button>
+<button data-ARCKHÉ-set-accent="purple" title="Roxo" type="button"></button>
+<button data-ARCKHÉ-set-accent="amber" title="êâmbar" type="button"></button>
+<button data-ARCKHÉ-set-accent="teal" title="Teal" type="button"></button>
+<button data-ARCKHÉ-set-accent="rose" title="Rosa" type="button"></button>
 </div>
 </div>
 </div>
@@ -261,9 +261,9 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">IntermediêÂ¡rio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Conceito</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do mêÂ³dulo 2.4" aria-valuemax="100" aria-valuemin="0" data-ARCKHê-meter="modulo:2-4" role="progressbar" style="max-width:420px">
-<div class="flex items-center justify-between text-sm text-neutral-400 mb-2"><span>Progresso do mêÂ³dulo</span><span><strong class="text-neutral-200" data-ARCKHê-meter-frac="">0 de 6</strong> êÂ· <span data-ARCKHê-meter-pct="">0%</span></span></div>
-<div class="ARCKHê-bar"><div class="ARCKHê-bar__fill" data-ARCKHê-meter-fill=""></div></div>
+<div aria-label="Progresso do mêÂ³dulo 2.4" aria-valuemax="100" aria-valuemin="0" data-ARCKHÉ-meter="modulo:2-4" role="progressbar" style="max-width:420px">
+<div class="flex items-center justify-between text-sm text-neutral-400 mb-2"><span>Progresso do mêÂ³dulo</span><span><strong class="text-neutral-200" data-ARCKHÉ-meter-frac="">0 de 6</strong> êÂ· <span data-ARCKHÉ-meter-pct="">0%</span></span></div>
+<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
 </div>
 </div>
 </header>
@@ -271,15 +271,15 @@
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10 items-start">
 <main id="conteudo">
 <!-- TêâPICO 1 -->
-<section class="mb-16" data-ARCKHê-module="2-4" data-ARCKHê-topic="modulo-2-4#topico-1" data-ARCKHê-track="2" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-module="2-4" data-ARCKHÉ-topic="modulo-2-4#topico-1" data-ARCKHÉ-track="2" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
 <h2 class="text-2xl font-bold">ê¢Å¡Â¡ O que êÂ© uma habilidade</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t1-p1">Uma habilidade êÂ© uma <strong class="text-blue-400">capacidade especêÂ­fica e acionêÂ¡vel</strong> de um agente ê¢â¬â algo concreto que ele sabe fazer e pode ser disparado sob demanda. "Resumir um texto", "classificar um e-mail", "consultar uma planilha" sêÂ£o habilidades. Repare na precisêÂ£o: nêÂ£o êÂ© "ser inteligente" nem "ajudar o cliente" (isso êÂ© papel ou objetivo), êÂ© uma aêÂ§êÂ£o delimitada, com uma entrada e uma saêÂ­da claras. Pensar em habilidades êÂ© pensar em <em class="text-neutral-400">verbos</em>, nêÂ£o em adjetivos.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t1-p1">Uma habilidade êÂ© uma <strong class="text-blue-400">capacidade especêÂ­fica e acionêÂ¡vel</strong> de um agente ê¢â¬â algo concreto que ele sabe fazer e pode ser disparado sob demanda. "Resumir um texto", "classificar um e-mail", "consultar uma planilha" sêÂ£o habilidades. Repare na precisêÂ£o: nêÂ£o êÂ© "ser inteligente" nem "ajudar o cliente" (isso êÂ© papel ou objetivo), êÂ© uma aêÂ§êÂ£o delimitada, com uma entrada e uma saêÂ­da claras. Pensar em habilidades êÂ© pensar em <em class="text-neutral-400">verbos</em>, nêÂ£o em adjetivos.</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
 <h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> A habilidade êÂ© um verbo, nêÂ£o um adjetivo</h3>
 <p class="text-neutral-300">"Atencioso" e "competente" nêÂ£o sêÂ£o habilidades ê¢â¬â sêÂ£o impressêÂµes. Uma habilidade tem que caber numa frase do tipo "ele consegue <em>fazer X com Y e devolver Z</em>". Se vocêÂª nêÂ£o consegue descrever a entrada e a saêÂ­da, ainda nêÂ£o êÂ© uma habilidade: êÂ© uma intenêÂ§êÂ£o vaga esperando para ser concretizada.</p>
@@ -311,22 +311,22 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Escopo</div><div class="text-xs text-neutral-400">delimitado, nêÂ£o aberto</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TêâPICO 2 -->
-<section class="mb-16" data-ARCKHê-module="2-4" data-ARCKHê-topic="modulo-2-4#topico-2" data-ARCKHê-track="2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-module="2-4" data-ARCKHÉ-topic="modulo-2-4#topico-2" data-ARCKHÉ-track="2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â° Habilidades comuns</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t2-p1">A maioria das soluêÂ§êÂµes de IA se monta combinando quatro famêÂ­lias de habilidades: <strong class="text-blue-400">resumir, classificar, consultar e gerar</strong>. Resumir condensa muita informaêÂ§êÂ£o em pouca. Classificar coloca cada coisa numa caixa (urgente/normal, lead quente/frio). Consultar busca um dado preciso onde ele mora (uma planilha, um sistema, uma base). Gerar produz algo novo a partir do que recebeu (um texto, uma proposta, uma resposta). Quase todo problema de negêÂ³cio êÂ© uma receita dessas quatro.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t2-p1">A maioria das soluêÂ§êÂµes de IA se monta combinando quatro famêÂ­lias de habilidades: <strong class="text-blue-400">resumir, classificar, consultar e gerar</strong>. Resumir condensa muita informaêÂ§êÂ£o em pouca. Classificar coloca cada coisa numa caixa (urgente/normal, lead quente/frio). Consultar busca um dado preciso onde ele mora (uma planilha, um sistema, uma base). Gerar produz algo novo a partir do que recebeu (um texto, uma proposta, uma resposta). Quase todo problema de negêÂ³cio êÂ© uma receita dessas quatro.</p>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5"><div class="text-2xl mb-2">ê°Å¸âÂ</div><h4 class="font-semibold text-neutral-100 mb-1">Resumir</h4><p class="text-xs text-neutral-400">Muita informaêÂ§êÂ£o entra, o essencial sai. Contratos, reuniêÂµes, e-mails longos.</p></div>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5"><div class="text-2xl mb-2">ê°Å¸ÂÂ·ê¯Â¸Â</div><h4 class="font-semibold text-neutral-100 mb-1">Classificar</h4><p class="text-xs text-neutral-400">Cada item recebe um rêÂ³tulo. UrgêÂªncia, tema, sentimento, tipo de pedido.</p></div>
@@ -350,22 +350,22 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Gerar</div><div class="text-xs text-neutral-400">produzir novo</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TêâPICO 3 -->
-<section class="mb-16" data-ARCKHê-module="2-4" data-ARCKHê-topic="modulo-2-4#topico-3" data-ARCKHê-track="2" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-module="2-4" data-ARCKHÉ-topic="modulo-2-4#topico-3" data-ARCKHÉ-track="2" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Habilidade ligada a objetivo</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t3-p1">Toda habilidade sêÂ³ faz sentido quando estêÂ¡ <strong class="text-blue-400">amarrada a um objetivo claro</strong>. A pergunta nêÂ£o êÂ© "que habilidade legal eu posso adicionar?", e sim "que objetivo esse agente persegue, e qual habilidade o aproxima dele?". A habilidade êÂ© o meio; o objetivo êÂ© o fim. Quando vocêÂª parte do objetivo, cada habilidade ganha um motivo de existir ê¢â¬â e fica fêÂ¡cil saber quando ela estêÂ¡ sobrando.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t3-p1">Toda habilidade sêÂ³ faz sentido quando estêÂ¡ <strong class="text-blue-400">amarrada a um objetivo claro</strong>. A pergunta nêÂ£o êÂ© "que habilidade legal eu posso adicionar?", e sim "que objetivo esse agente persegue, e qual habilidade o aproxima dele?". A habilidade êÂ© o meio; o objetivo êÂ© o fim. Quando vocêÂª parte do objetivo, cada habilidade ganha um motivo de existir ê¢â¬â e fica fêÂ¡cil saber quando ela estêÂ¡ sobrando.</p>
 <!-- SVG: objetivo no centro -> habilidades justificadas -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Um objetivo no centro irradia para trêÂªs habilidades justificadas; ao lado, uma habilidade solta sem objetivo aparece desligada" class="w-full h-auto" role="img" viewbox="0 0 1000 210">
@@ -409,22 +409,22 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Sem objetivo</div><div class="text-xs text-neutral-400">nêÂ£o entra</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TêâPICO 4 -->
-<section class="mb-16" data-ARCKHê-module="2-4" data-ARCKHê-topic="modulo-2-4#topico-4" data-ARCKHê-track="2" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-module="2-4" data-ARCKHÉ-topic="modulo-2-4#topico-4" data-ARCKHÉ-track="2" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å¡Â« Sem intenêÂ§êÂ£o vira excesso</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t4-p1">Existe uma tentaêÂ§êÂ£o forte: dar ao agente <em class="text-neutral-400">todas</em> as habilidades possêÂ­veis, "por garantia". êâ° um erro. <strong class="text-blue-400">Habilidade sem intenêÂ§êÂ£o vira excesso</strong>, e excesso cobra um preêÂ§o: o agente fica mais lento, mais caro, mais difêÂ­cil de prever e mais propenso a usar a habilidade errada na hora errada. Mais habilidades nêÂ£o êÂ© igual a mais valor ê¢â¬â êÂ© frequentemente igual a mais confusêÂ£o. O agente êÂºtil êÂ© enxuto: tem exatamente o que precisa para cumprir seu objetivo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t4-p1">Existe uma tentaêÂ§êÂ£o forte: dar ao agente <em class="text-neutral-400">todas</em> as habilidades possêÂ­veis, "por garantia". êâ° um erro. <strong class="text-blue-400">Habilidade sem intenêÂ§êÂ£o vira excesso</strong>, e excesso cobra um preêÂ§o: o agente fica mais lento, mais caro, mais difêÂ­cil de prever e mais propenso a usar a habilidade errada na hora errada. Mais habilidades nêÂ£o êÂ© igual a mais valor ê¢â¬â êÂ© frequentemente igual a mais confusêÂ£o. O agente êÂºtil êÂ© enxuto: tem exatamente o que precisa para cumprir seu objetivo.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
 <h4 class="font-bold text-blue-400 mb-4">ê¢Åâ Agente enxuto</h4>
@@ -456,22 +456,22 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Enxuto</div><div class="text-xs text-neutral-400">sêÂ³ o necessêÂ¡rio</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TêâPICO 5 -->
-<section class="mb-16" data-ARCKHê-module="2-4" data-ARCKHê-topic="modulo-2-4#topico-5" data-ARCKHê-track="2" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-module="2-4" data-ARCKHÉ-topic="modulo-2-4#topico-5" data-ARCKHÉ-track="2" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
 <h2 class="text-2xl font-bold">ê°Å¸Å½Å¡ê¯Â¸Â Acionar a habilidade certa</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t5-p1">Ter a habilidade nêÂ£o basta ê¢â¬â o agente precisa <strong class="text-blue-400">acionar a habilidade certa na hora certa</strong>. Quando alguêÂ©m manda um contrato e pede "o que êÂ© importante aqui?", a resposta êÂ© resumir, nêÂ£o gerar. Quando pergunta "tem em estoque?", êÂ© consultar, nêÂ£o classificar. Esse roteamento ê¢â¬â ler a intenêÂ§êÂ£o do pedido e escolher a habilidade adequada ê¢â¬â êÂ© o que separa um agente que acerta de um que responde qualquer coisa. A intenêÂ§êÂ£o do pedido guia a escolha.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t5-p1">Ter a habilidade nêÂ£o basta ê¢â¬â o agente precisa <strong class="text-blue-400">acionar a habilidade certa na hora certa</strong>. Quando alguêÂ©m manda um contrato e pede "o que êÂ© importante aqui?", a resposta êÂ© resumir, nêÂ£o gerar. Quando pergunta "tem em estoque?", êÂ© consultar, nêÂ£o classificar. Esse roteamento ê¢â¬â ler a intenêÂ§êÂ£o do pedido e escolher a habilidade adequada ê¢â¬â êÂ© o que separa um agente que acerta de um que responde qualquer coisa. A intenêÂ§êÂ£o do pedido guia a escolha.</p>
 <!-- timeline: pedido -> ler intenêÂ§êÂ£o -> escolher -> executar -> devolver -->
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
@@ -507,22 +507,22 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Acerto</div><div class="text-xs text-neutral-400">certa na hora certa</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- TêâPICO 6 -->
-<section class="mb-16" data-ARCKHê-module="2-4" data-ARCKHê-topic="modulo-2-4#topico-6" data-ARCKHê-track="2" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-module="2-4" data-ARCKHÉ-topic="modulo-2-4#topico-6" data-ARCKHÉ-track="2" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
 <h2 class="text-2xl font-bold">ê°Å¸Â§Â© Habilidades compêÂµem o agente êÂºtil</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHê-block="m2-4-t6-p1">No fim, um agente êÂºtil êÂ© uma <strong class="text-blue-400">composiêÂ§êÂ£o enxuta de habilidades ligadas a um objetivo</strong>. NêÂ£o êÂ© o nêÂºmero de habilidades que cria valor ê¢â¬â êÂ© a coerêÂªncia entre elas e o propêÂ³sito do agente. Um bom agente de atendimento, por exemplo, normalmente combina poucas habilidades bem escolhidas: classificar o pedido, consultar a informaêÂ§êÂ£o e gerar a resposta. Cada uma puxa o agente para mais perto do objetivo. Habilidades sêÂ£o as peêÂ§as; a intenêÂ§êÂ£o êÂ© o que as monta na ordem certa.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t6-p1">No fim, um agente êÂºtil êÂ© uma <strong class="text-blue-400">composiêÂ§êÂ£o enxuta de habilidades ligadas a um objetivo</strong>. NêÂ£o êÂ© o nêÂºmero de habilidades que cria valor ê¢â¬â êÂ© a coerêÂªncia entre elas e o propêÂ³sito do agente. Um bom agente de atendimento, por exemplo, normalmente combina poucas habilidades bem escolhidas: classificar o pedido, consultar a informaêÂ§êÂ£o e gerar a resposta. Cada uma puxa o agente para mais perto do objetivo. Habilidades sêÂ£o as peêÂ§as; a intenêÂ§êÂ£o êÂ© o que as monta na ordem certa.</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">As habilidades de um agente de atendimento</h3>
 <div class="font-mono text-sm text-neutral-300 space-y-1.5 bg-dark-900/60 rounded-lg p-4 border border-dark-700">
@@ -547,21 +547,21 @@
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Quem monta</div><div class="text-xs text-neutral-400">a intenêÂ§êÂ£o</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHê-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHê-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHê-ico-done">ê¢âÂ</span>
-<span class="ARCKHê-label-todo">Marcar como lido</span><span class="ARCKHê-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
+<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
+<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
 </button>
 </div>
 </section>
 <!-- CHECAGEM LEVE (opcional, nêÂ£o bloqueia) -->
-<div class="ARCKHê-check mt-4 mb-12 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHê-check="modulo-2-4#q1">
+<div class="ARCKHÉ-check mt-4 mb-12 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-2-4#q1">
 <p class="font-medium mb-4">Auto-checagem (opcional): por que dar todas as habilidades possêÂ­veis a um agente êÂ© um erro?</p>
-<div class="ARCKHê-check-options space-y-2">
-<button class="ARCKHê-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="0" type="button">Porque toda habilidade extra êÂ© gratuita e nunca atrapalha.</button>
-<button class="ARCKHê-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="1" type="button">Porque habilidade sem intenêÂ§êÂ£o vira excesso: deixa o agente lento, caro e propenso a usar a habilidade errada.</button>
-<button class="ARCKHê-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHê-check-option="2" type="button">Porque agentes sêÂ³ podem ter no mêÂ¡ximo quatro habilidades.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Porque toda habilidade extra êÂ© gratuita e nunca atrapalha.</button>
+<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Porque habilidade sem intenêÂ§êÂ£o vira excesso: deixa o agente lento, caro e propenso a usar a habilidade errada.</button>
+<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Porque agentes sêÂ³ podem ter no mêÂ¡ximo quatro habilidades.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHê-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO -->
 <section class="mb-8">
@@ -588,8 +588,8 @@
 </main>
 <!-- TOC STICKY + SCROLLSPY -->
 <aside class="hidden lg:block">
-<nav aria-label="êÂndice do mêÂ³dulo" class="sticky top-20 self-start text-sm" data-ARCKHê-toc="">
-<p class="text-neutral-400 mb-3 font-medium">Nesta pêÂ¡gina <span class="text-neutral-500" data-ARCKHê-section-counter=""></span></p>
+<nav aria-label="êÂndice do mêÂ³dulo" class="sticky top-20 self-start text-sm" data-ARCKHÉ-toc="">
+<p class="text-neutral-400 mb-3 font-medium">Nesta pêÂ¡gina <span class="text-neutral-500" data-ARCKHÉ-section-counter=""></span></p>
 <ol class="space-y-2 border-l border-dark-600 pl-4">
 <li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-1">1. O que êÂ© uma habilidade</a></li>
 <li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-2">2. Habilidades comuns</a></li>
@@ -609,10 +609,10 @@
 <!-- learn.js + init + checagem -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHê && typeof window.ARCKHê.init === 'function') {
-      window.ARCKHê.init();
-      if (ARCKHê.registerCheck) {
-        ARCKHê.registerCheck('modulo-2-4#q1', {
+    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+      window.ARCKHÉ.init();
+      if (ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-2-4#q1', {
           answer: 1,
           explain: {
             0: 'NêÂ£o ê¢â¬â habilidade extra nunca êÂ© de graêÂ§a: custa velocidade, dinheiro e previsibilidade.',
