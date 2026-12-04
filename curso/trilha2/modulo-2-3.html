@@ -2,31 +2,30 @@
 
 <html class="dark" lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="jarvis" name="ARCKHÉ-course"/>
+<meta content="jarvis" name="inema-course"/>
 <!-- 1) ANTI-FOUC (REL = "../..") -->
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('ARCKHÉ.prefs');
+        var raw = localStorage.getItem('inema.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'}, 'claro':{dark:false,attr:null,cs:'light'}, 'sepia':{dark:false,attr:'sepia',cs:'light'}, 'foco':{dark:null,attr:'foco',cs:null}, 'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'}, 'claro':{dark:false,attr:null,cs:'light'}, 'sepia':{dark:false,attr:'sepia',cs:'light'}, 'foco':{dark:null,attr:'foco',cs:null}, 'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['inema-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'emerald');
       var s = html.style; var scale = (+p.fontScale||100);
-      s.setProperty('--ARCKHÉ-font-scale', (scale/100).toString()); s.setProperty('font-size', scale+'%');
+      s.setProperty('--inema-font-scale', (scale/100).toString()); s.setProperty('font-size', scale+'%');
       s.setProperty('--measure', (+p.lineWidth||68)+'ch'); s.setProperty('--lh-body', (+p.leading||1.7).toString());
       var fam = p.font==='system' ? 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' : (p.font==='leitura' ? '"Atkinson Hyperlegible", "Inter", system-ui, sans-serif' : '"Inter", system-ui, sans-serif');
       s.setProperty('--font-body', fam);
@@ -37,7 +36,7 @@
   })();
   </script>
 <!-- 2) Manifesto (identico em TODAS as paginas) -->
-<script data-ARCKHÉ-manifest="" type="application/json">
+<script data-inema-manifest="" type="application/json">
   {
     "course": "jarvis",
     "tracks": [
@@ -68,11 +67,11 @@
     ]
   }
   </script>
-<title>MêÂ³dulo 2.3 êÂ· Agentes | Arquitetura de IntenêÂ§êÂ£o da IA</title>
+<title>Módulo 2.3 · Agentes | Arquitetura de Intenção da IA</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
@@ -107,14 +106,14 @@
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,0.08); }
     /* sem gradientes + especiais */
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .text-primary { color: #a16207; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #0369a1; }
+    html:not(.dark) .text-yellow-400 { color: #a16207; }
     html:not(.dark) .text-red-400 { color: #b91c1c; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     /* dark - bordas suaves */
     .dark .border-dark-600 { border-color: #374151; }
@@ -130,20 +129,19 @@
     .toc-link.is-active { color: #60a5fa; font-weight: 600; }
     html:not(.dark) .toc-link.is-active { color: #2563eb; }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha2/modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
+<link href="https://inematds.github.io/arquitetura-de-intencao-da-ia/curso/trilha2/modulo-2-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/arquitetura-de-intencao-da-ia/en/curso/trilha2/modulo-2-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/arquitetura-de-intencao-da-ia/es/curso/trilha2/modulo-2-3.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <!-- NAV COMPLETO -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-14">
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html">
-<span class="text-2xl">ê°Å¸Â§Â </span><span class="font-bold text-lg hidden sm:inline">Arquitetura de IntenêÂ§êÂ£o</span>
+<span class="text-2xl">🧠</span><span class="font-bold text-lg hidden sm:inline">Arquitetura de Intenção</span>
 </a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia" target="_blank">ARCKHÉ AI.CLUB</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html">
@@ -152,46 +150,46 @@
 <span class="sm:hidden">D2</span><span class="hidden sm:inline">Dia 2</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html">
 <span class="sm:hidden">D3</span><span class="hidden sm:inline">Dia 3</span></a>
-<button class="ml-1 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-sm font-medium text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-ARCKHÉ-journey-open="" title="Minha jornada" type="button">
-<span aria-hidden="true">ê¢âÂ·</span><span class="hidden sm:inline">Jornada</span>
-<span class="ARCKHÉ-journey-badge hidden" data-count="0" data-ARCKHÉ-journey-badge=""></span>
+<button class="ml-1 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-sm font-medium text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors" data-inema-journey-open="" title="Minha jornada" type="button">
+<span aria-hidden="true">◷</span><span class="hidden sm:inline">Jornada</span>
+<span class="inema-journey-badge hidden" data-count="0" data-inema-journey-badge=""></span>
 </button>
 <div class="appearance-anchor">
-<button aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors text-neutral-300" data-ARCKHÉ-appearance-toggle="[data-ARCKHÉ-appearance]" title="AparêÂªncia e leitura" type="button"><span aria-hidden="true">ê¢ââ</span></button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="">
-<div aria-label="Tema" class="ARCKHÉ-segment" role="group">
-<button data-ARCKHÉ-set-theme="ARCKHÉ-dark" type="button">Escuro</button>
-<button data-ARCKHÉ-set-theme="claro" type="button">Claro</button>
-<button data-ARCKHÉ-set-theme="sepia" type="button">SêÂ©pia</button>
-<button data-ARCKHÉ-set-theme="foco" type="button">Foco</button>
-<button data-ARCKHÉ-set-theme="contraste" type="button">Alto contraste</button>
+<button aria-expanded="false" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors text-neutral-300" data-inema-appearance-toggle="[data-inema-appearance]" title="Aparência e leitura" type="button"><span aria-hidden="true">◑</span></button>
+<div class="inema-appearance-pop" data-inema-appearance="">
+<div aria-label="Tema" class="inema-segment" role="group">
+<button data-inema-set-theme="inema-dark" type="button">Escuro</button>
+<button data-inema-set-theme="claro" type="button">Claro</button>
+<button data-inema-set-theme="sepia" type="button">Sépia</button>
+<button data-inema-set-theme="foco" type="button">Foco</button>
+<button data-inema-set-theme="contraste" type="button">Alto contraste</button>
 </div>
-<div aria-label="Fonte" class="ARCKHÉ-segment" role="group">
-<button data-ARCKHÉ-set-font="inter" type="button">Inter</button>
-<button data-ARCKHÉ-set-font="system" type="button">Sistema</button>
-<button data-ARCKHÉ-set-font="leitura" type="button">Leitura</button>
+<div aria-label="Fonte" class="inema-segment" role="group">
+<button data-inema-set-font="inter" type="button">Inter</button>
+<button data-inema-set-font="system" type="button">Sistema</button>
+<button data-inema-set-font="leitura" type="button">Leitura</button>
 </div>
-<div aria-label="Tamanho do texto" class="ARCKHÉ-segment" role="group">
-<button data-ARCKHÉ-set-fontscale="100" type="button">A</button>
-<button data-ARCKHÉ-set-fontscale="112" type="button">A+</button>
-<button data-ARCKHÉ-set-fontscale="125" type="button">A++</button>
+<div aria-label="Tamanho do texto" class="inema-segment" role="group">
+<button data-inema-set-fontscale="100" type="button">A</button>
+<button data-inema-set-fontscale="112" type="button">A+</button>
+<button data-inema-set-fontscale="125" type="button">A++</button>
 </div>
-<div aria-label="Largura da linha" class="ARCKHÉ-segment" role="group">
-<button data-ARCKHÉ-set-linewidth="60" type="button">Estreito</button>
-<button data-ARCKHÉ-set-linewidth="68" type="button">MêÂ©dio</button>
-<button data-ARCKHÉ-set-linewidth="75" type="button">Largo</button>
+<div aria-label="Largura da linha" class="inema-segment" role="group">
+<button data-inema-set-linewidth="60" type="button">Estreito</button>
+<button data-inema-set-linewidth="68" type="button">Médio</button>
+<button data-inema-set-linewidth="75" type="button">Largo</button>
 </div>
-<div aria-label="Entrelinha" class="ARCKHÉ-segment" role="group">
-<button data-ARCKHÉ-set-leading="1.45" type="button">Compacto</button>
-<button data-ARCKHÉ-set-leading="1.7" type="button">ConfortêÂ¡vel</button>
+<div aria-label="Entrelinha" class="inema-segment" role="group">
+<button data-inema-set-leading="1.45" type="button">Compacto</button>
+<button data-inema-set-leading="1.7" type="button">Confortável</button>
 </div>
-<div aria-label="Cor de acento" class="ARCKHÉ-accent-grid" role="group">
-<button data-ARCKHÉ-set-accent="emerald" title="Esmeralda" type="button"></button>
-<button data-ARCKHÉ-set-accent="blue" title="Azul" type="button"></button>
-<button data-ARCKHÉ-set-accent="purple" title="Roxo" type="button"></button>
-<button data-ARCKHÉ-set-accent="amber" title="êâmbar" type="button"></button>
-<button data-ARCKHÉ-set-accent="teal" title="Teal" type="button"></button>
-<button data-ARCKHÉ-set-accent="rose" title="Rosa" type="button"></button>
+<div aria-label="Cor de acento" class="inema-accent-grid" role="group">
+<button data-inema-set-accent="emerald" title="Esmeralda" type="button"></button>
+<button data-inema-set-accent="blue" title="Azul" type="button"></button>
+<button data-inema-set-accent="purple" title="Roxo" type="button"></button>
+<button data-inema-set-accent="amber" title="Âmbar" type="button"></button>
+<button data-inema-set-accent="teal" title="Teal" type="button"></button>
+<button data-inema-set-accent="rose" title="Rosa" type="button"></button>
 </div>
 </div>
 </div>
@@ -202,29 +200,29 @@
 <!-- BREADCRUMB -->
 <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
 <div class="flex items-center space-x-2 text-sm text-neutral-400">
-<a class="hover:text-blue-400" href="../../index.html">InêÂ­cio</a><span>/</span>
+<a class="hover:text-blue-400" href="../../index.html">Início</a><span>/</span>
 <a class="hover:text-blue-400" href="index.html">Dia 2</a><span>/</span>
-<span class="text-blue-400">MêÂ³dulo 2.3</span>
+<span class="text-blue-400">Módulo 2.3</span>
 </div>
 </nav>
 <!-- HEADER -->
 <header class="bg-gradient-to-br from-blue-900/30 via-dark-800 to-dark-800 py-12 border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MêâDULO 2.3</span>
-<h1 class="text-3xl sm:text-4xl font-bold mb-4">ê°Å¸âÂ· Agentes</h1>
-<p class="text-lg text-neutral-400 max-w-3xl mb-8">O agente êÂ© o trabalhador especializado do Jarvis: um faz uma coisa, e faz bem. Mas antes de criar qualquer agente, a pergunta vem primeiro ê¢â¬â <strong class="text-blue-400">qual intenêÂ§êÂ£o esse agente realiza?</strong> Aqui vocêÂª aprende a dar a cada agente o que ele precisa para trabalhar: instruêÂ§êÂ£o, contexto, memêÂ³ria, regras, limites e um critêÂ©rio claro de sucesso.</p>
-<!-- SVG HERO: um serviêÂ§o dispara vêÂ¡rios agentes especializados (fan-out) -->
+<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full mb-4">MÓDULO 2.3</span>
+<h1 class="text-3xl sm:text-4xl font-bold mb-4">👷 Agentes</h1>
+<p class="text-lg text-neutral-400 max-w-3xl mb-8">O agente é o trabalhador especializado do Jarvis: um faz uma coisa, e faz bem. Mas antes de criar qualquer agente, a pergunta vem primeiro — <strong class="text-blue-400">qual intenção esse agente realiza?</strong> Aqui você aprende a dar a cada agente o que ele precisa para trabalhar: instrução, contexto, memória, regras, limites e um critério claro de sucesso.</p>
+<!-- SVG HERO: um serviço dispara vários agentes especializados (fan-out) -->
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-8 overflow-hidden">
-<svg aria-label="Diagrama: um serviêÂ§o dispara vêÂ¡rios agentes especializados em paralelo, cada um com um trabalho, e juntos entregam o serviêÂ§o" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
+<svg aria-label="Diagrama: um serviço dispara vários agentes especializados em paralelo, cada um com um trabalho, e juntos entregam o serviço" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
 <lineargradient id="m23-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient>
 <filter height="180%" id="m23-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter>
 <pattern height="32" id="m23-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.12" r="1.3"></circle></pattern>
 <marker id="m23-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker>
-<marker id="m23-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#697B93"></path></marker>
+<marker id="m23-ahc" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#38bdf8"></path></marker>
 </defs>
 <rect fill="url(#m23-grid)" height="240" width="1000" x="0" y="0"></rect>
-<!-- serviêÂ§o -> agentes -->
+<!-- serviço -> agentes -->
 <g fill="none" opacity="0.6" stroke="#60a5fa" stroke-width="1.8">
 <path d="M196,120 C300,120 320,46 452,46" marker-end="url(#m23-ah)"></path>
 <path d="M196,120 C300,120 320,85 452,85" marker-end="url(#m23-ah)"></path>
@@ -232,397 +230,397 @@
 <path d="M196,120 C300,120 320,155 452,155" marker-end="url(#m23-ah)"></path>
 <path d="M196,120 C300,120 320,194 452,194" marker-end="url(#m23-ah)"></path>
 </g>
-<!-- agentes -> serviêÂ§o entregue -->
-<g fill="none" opacity="0.5" stroke="#697B93" stroke-width="1.8">
+<!-- agentes -> serviço entregue -->
+<g fill="none" opacity="0.5" stroke="#38bdf8" stroke-width="1.8">
 <path d="M588,46  C700,46 720,120 800,120" marker-end="url(#m23-ahc)"></path>
 <path d="M588,85  C700,85 720,120 800,120" marker-end="url(#m23-ahc)"></path>
 <path d="M588,120 L800,120" marker-end="url(#m23-ahc)"></path>
 <path d="M588,155 C700,155 720,120 800,120" marker-end="url(#m23-ahc)"></path>
 <path d="M588,194 C700,194 720,120 800,120" marker-end="url(#m23-ahc)"></path>
 </g>
-<!-- serviêÂ§o (origem) -->
+<!-- serviço (origem) -->
 <g filter="url(#m23-glow)"><rect fill="#0e1622" height="64" rx="14" stroke="url(#m23-grad)" stroke-width="2" width="156" x="40" y="88"></rect></g>
-<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="118" y="114">ServiêÂ§o</text>
-<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="118" y="134">define o "o quêÂª"</text>
+<text fill="#60a5fa" font-family="Inter,sans-serif" font-size="17" font-weight="600" text-anchor="middle" x="118" y="114">Serviço</text>
+<text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="118" y="134">define o "o quê"</text>
 <!-- agentes especializados -->
 <g font-family="Inter,sans-serif" font-size="12.5" font-weight="600">
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#697B93" stroke-width="2" width="136" x="452" y="30"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="51">triagem</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#697B93" stroke-width="2" width="136" x="452" y="69"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="90">resposta</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#697B93" stroke-width="2" width="136" x="452" y="104"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="125">cobranêÂ§a</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#697B93" stroke-width="2" width="136" x="452" y="139"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="160">agendamento</text></g>
-<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#697B93" stroke-width="2" width="136" x="452" y="178"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="199">resumo ê¢â¬Â¦</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="30"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="51">triagem</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="69"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="90">resposta</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="104"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="125">cobrança</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="139"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="160">agendamento</text></g>
+<g class="wf-a"><rect fill="#0e1b26" height="32" rx="9" stroke="#38bdf8" stroke-width="2" width="136" x="452" y="178"></rect><text fill="#bfe6ff" text-anchor="middle" x="520" y="199">resumo …</text></g>
 </g>
-<!-- serviêÂ§o entregue (resultado) -->
+<!-- serviço entregue (resultado) -->
 <g filter="url(#m23-glow)"><rect fill="#0e1622" height="64" rx="14" stroke="url(#m23-grad)" stroke-width="2" width="156" x="800" y="88"></rect></g>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="878" y="114">Entregue</text>
 <text fill="#bfdbfe" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="878" y="134">o "como" feito</text>
-<text fill="#9aa4b2" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="228">Um trabalho cada ê¢â¬â vêÂ¡rios agentes especializados realizam o serviêÂ§o.</text>
+<text fill="#9aa4b2" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="500" y="228">Um trabalho cada — vários agentes especializados realizam o serviço.</text>
 </svg>
 </div>
 <div class="grid grid-cols-4 gap-4 max-w-2xl mb-6">
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">TêÂ³picos</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">6</div><div class="text-xs text-neutral-400">Tópicos</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">~50</div><div class="text-xs text-neutral-400">Minutos</div></div>
-<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">IntermediêÂ¡rio</div><div class="text-xs text-neutral-400">NêÂ­vel</div></div>
+<div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Intermediário</div><div class="text-xs text-neutral-400">Nível</div></div>
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Conceito</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
-<div aria-label="Progresso do mêÂ³dulo 2.3" aria-valuemax="100" aria-valuemin="0" data-ARCKHÉ-meter="modulo:2-3" role="progressbar" style="max-width:420px">
-<div class="flex items-center justify-between text-sm text-neutral-400 mb-2"><span>Progresso do mêÂ³dulo</span><span><strong class="text-neutral-200" data-ARCKHÉ-meter-frac="">0 de 6</strong> êÂ· <span data-ARCKHÉ-meter-pct="">0%</span></span></div>
-<div class="ARCKHÉ-bar"><div class="ARCKHÉ-bar__fill" data-ARCKHÉ-meter-fill=""></div></div>
+<div aria-label="Progresso do módulo 2.3" aria-valuemax="100" aria-valuemin="0" data-inema-meter="modulo:2-3" role="progressbar" style="max-width:420px">
+<div class="flex items-center justify-between text-sm text-neutral-400 mb-2"><span>Progresso do módulo</span><span><strong class="text-neutral-200" data-inema-meter-frac="">0 de 6</strong> · <span data-inema-meter-pct="">0%</span></span></div>
+<div class="inema-bar"><div class="inema-bar__fill" data-inema-meter-fill=""></div></div>
 </div>
 </div>
 </header>
 <!-- CORPO + TOC -->
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:grid lg:grid-cols-[1fr_220px] lg:gap-10 items-start">
 <main id="conteudo">
-<!-- TêâPICO 1 -->
-<section class="mb-16" data-ARCKHÉ-module="2-3" data-ARCKHÉ-topic="modulo-2-3#topico-1" data-ARCKHÉ-track="2" id="topico-1">
+<!-- TÓPICO 1 -->
+<section class="mb-16" data-inema-module="2-3" data-inema-topic="modulo-2-3#topico-1" data-inema-track="2" id="topico-1">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ· O que êÂ© um agente</h2>
+<h2 class="text-2xl font-bold">👷 O que é um agente</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t1-p1">Um agente êÂ© um <strong class="text-blue-400">trabalhador do Jarvis</strong>: uma peêÂ§a que recebe uma tarefa, executa e devolve um resultado. Pense numa empresa de verdade ê¢â¬â vocêÂª nêÂ£o contrata uma pessoa para "fazer tudo". VocêÂª contrata alguêÂ©m para atender, alguêÂ©m para vender, alguêÂ©m para organizar documentos. No Jarvis êÂ© igual: cada agente êÂ© como um funcionêÂ¡rio com uma funêÂ§êÂ£o clara. O serviêÂ§o diz <em class="text-neutral-400">o que</em> precisa ser feito; o agente êÂ© <em class="text-neutral-400">quem</em> faz.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t1-p1">Um agente é um <strong class="text-blue-400">trabalhador do Jarvis</strong>: uma peça que recebe uma tarefa, executa e devolve um resultado. Pense numa empresa de verdade — você não contrata uma pessoa para "fazer tudo". Você contrata alguém para atender, alguém para vender, alguém para organizar documentos. No Jarvis é igual: cada agente é como um funcionário com uma função clara. O serviço diz <em class="text-neutral-400">o que</em> precisa ser feito; o agente é <em class="text-neutral-400">quem</em> faz.</p>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â©</span> Agente = funcionêÂ¡rio, nêÂ£o o sistema inteiro</h3>
-<p class="text-neutral-300">O sistema (o Jarvis) êÂ© a empresa. O serviêÂ§o êÂ© o departamento. O agente êÂ© a pessoa que senta na cadeira e faz o trabalho. Quando vocêÂª separa essas trêÂªs coisas, fica fêÂ¡cil desenhar a soluêÂ§êÂ£o: primeiro o departamento (serviêÂ§o), depois quem trabalha nele (agentes), depois o que cada um precisa para trabalhar bem.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🧩</span> Agente = funcionário, não o sistema inteiro</h3>
+<p class="text-neutral-300">O sistema (o Jarvis) é a empresa. O serviço é o departamento. O agente é a pessoa que senta na cadeira e faz o trabalho. Quando você separa essas três coisas, fica fácil desenhar a solução: primeiro o departamento (serviço), depois quem trabalha nele (agentes), depois o que cada um precisa para trabalhar bem.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">ê¢Åâ Um agente êÂ©</h4>
+<h4 class="font-bold text-blue-400 mb-4">✓ Um agente é</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>Um trabalhador com uma funêÂ§êÂ£o</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>Quem executa o "como" do serviêÂ§o</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>Algo que recebe entrada e devolve saêÂ­da</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>Uma peêÂ§a do sistema, nêÂ£o o sistema</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Um trabalhador com uma função</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Quem executa o "como" do serviço</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Algo que recebe entrada e devolve saída</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Uma peça do sistema, não o sistema</span></li>
 </ul>
 </div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Um agente nêÂ£o êÂ©</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Um agente não é</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>O Jarvis inteiro numa caixa sêÂ³</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Um faz-tudo sem foco</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Apenas "um prompt esperto"</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Algo que decide sozinho a estratêÂ©gia</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>O Jarvis inteiro numa caixa só</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Um faz-tudo sem foco</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Apenas "um prompt esperto"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Algo que decide sozinho a estratégia</span></li>
 </ul>
 </div>
 </div>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Agente</div><div class="text-xs text-neutral-400">um trabalhador</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">ServiêÂ§o</div><div class="text-xs text-neutral-400">o "o quêÂª"</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Serviço</div><div class="text-xs text-neutral-400">o "o quê"</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Agente faz</div><div class="text-xs text-neutral-400">o "como"</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">êâ° peêÂ§a</div><div class="text-xs text-neutral-400">nêÂ£o o todo</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">É peça</div><div class="text-xs text-neutral-400">não o todo</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- TêâPICO 2 -->
-<section class="mb-16" data-ARCKHÉ-module="2-3" data-ARCKHÉ-topic="modulo-2-3#topico-2" data-ARCKHÉ-track="2" id="topico-2">
+<!-- TÓPICO 2 -->
+<section class="mb-16" data-inema-module="2-3" data-inema-topic="modulo-2-3#topico-2" data-inema-track="2" id="topico-2">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span>
-<h2 class="text-2xl font-bold">ê°Å¸Å½Â¯ Especializado: um trabalho cada</h2>
+<h2 class="text-2xl font-bold">🎯 Especializado: um trabalho cada</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t2-p1">A regra de ouro dos agentes: <strong class="text-blue-400">um agente, um trabalho</strong>. Um agente que tenta fazer tudo faz tudo mal ê¢â¬â ele perde o foco, as instruêÂ§êÂµes viram um amontoado e ninguêÂ©m consegue dizer se ele acertou. JêÂ¡ um agente especializado êÂ© fêÂ¡cil de instruir, fêÂ¡cil de testar e fêÂ¡cil de melhorar. Em vez de um "super agente", o Jarvis usa vêÂ¡rios agentes pequenos, cada um afiado na sua tarefa.</p>
-<!-- grid ê¢Åâ/ê¢Åâ #2 -->
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t2-p1">A regra de ouro dos agentes: <strong class="text-blue-400">um agente, um trabalho</strong>. Um agente que tenta fazer tudo faz tudo mal — ele perde o foco, as instruções viram um amontoado e ninguém consegue dizer se ele acertou. Já um agente especializado é fácil de instruir, fácil de testar e fácil de melhorar. Em vez de um "super agente", o Jarvis usa vários agentes pequenos, cada um afiado na sua tarefa.</p>
+<!-- grid ✓/✗ #2 -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ Um faz-tudo</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Um faz-tudo</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>InstruêÂ§êÂµes enormes e confusas</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Erra em tudo um pouco</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>DifêÂ­cil saber onde falhou</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>ImpossêÂ­vel medir sucesso</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Instruções enormes e confusas</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Erra em tudo um pouco</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Difícil saber onde falhou</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Impossível medir sucesso</span></li>
 </ul>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">ê¢Åâ VêÂ¡rios especializados</h4>
+<h4 class="font-bold text-blue-400 mb-4">✓ Vários especializados</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>InstruêÂ§êÂ£o curta e clara por agente</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>Cada um acerta no que faz</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>FêÂ¡cil ver quem falhou</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>DêÂ¡ para medir e melhorar um por um</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Instrução curta e clara por agente</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Cada um acerta no que faz</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Fácil ver quem falhou</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Dá para medir e melhorar um por um</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
-<p class="text-neutral-300 text-sm">Se vocêÂª nêÂ£o consegue descrever o trabalho de um agente em uma frase ("ele classifica e-mails como urgente ou normal"), ele estêÂ¡ fazendo demais. Quebre em dois. Quanto mais curta a descriêÂ§êÂ£o, melhor o agente.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica prática</h3>
+<p class="text-neutral-300 text-sm">Se você não consegue descrever o trabalho de um agente em uma frase ("ele classifica e-mails como urgente ou normal"), ele está fazendo demais. Quebre em dois. Quanto mais curta a descrição, melhor o agente.</p>
 </div>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Regra</div><div class="text-xs text-neutral-400">um trabalho cada</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Faz-tudo</div><div class="text-xs text-neutral-400">faz tudo mal</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Especialista</div><div class="text-xs text-neutral-400">afiado e testêÂ¡vel</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Especialista</div><div class="text-xs text-neutral-400">afiado e testável</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Teste</div><div class="text-xs text-neutral-400">cabe em 1 frase</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- TêâPICO 3 -->
-<section class="mb-16" data-ARCKHÉ-module="2-3" data-ARCKHÉ-topic="modulo-2-3#topico-3" data-ARCKHÉ-track="2" id="topico-3">
+<!-- TÓPICO 3 -->
+<section class="mb-16" data-inema-module="2-3" data-inema-topic="modulo-2-3#topico-3" data-inema-track="2" id="topico-3">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span>
-<h2 class="text-2xl font-bold">ê°Å¸âÂ InstruêÂ§êÂ£o e contexto</h2>
+<h2 class="text-2xl font-bold">📝 Instrução e contexto</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t3-p1">Um trabalhador novo precisa de duas coisas no primeiro dia: <strong class="text-blue-400">a instruêÂ§êÂ£o</strong> (o que fazer e como) e <strong class="text-blue-400">o contexto</strong> (informaêÂ§êÂ£o sobre a empresa, o cliente, a situaêÂ§êÂ£o). Com o agente êÂ© igual. A instruêÂ§êÂ£o diz o trabalho; o contexto dêÂ¡ o terreno. InstruêÂ§êÂ£o sem contexto vira resposta genêÂ©rica; contexto sem instruêÂ§êÂ£o vira informaêÂ§êÂ£o solta. Os dois juntos êÂ© que fazem o agente trabalhar como gente de dentro da casa.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t3-p1">Um trabalhador novo precisa de duas coisas no primeiro dia: <strong class="text-blue-400">a instrução</strong> (o que fazer e como) e <strong class="text-blue-400">o contexto</strong> (informação sobre a empresa, o cliente, a situação). Com o agente é igual. A instrução diz o trabalho; o contexto dá o terreno. Instrução sem contexto vira resposta genérica; contexto sem instrução vira informação solta. Os dois juntos é que fazem o agente trabalhar como gente de dentro da casa.</p>
 <!-- timeline #1 -->
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">A instruêÂ§êÂ£o</h4><p class="text-neutral-300 text-sm">"VocêÂª responde dêÂºvidas de clientes sobre entrega. Seja direto, gentil e nunca prometa prazo que nêÂ£o estêÂ¡ na tabela."</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">A instrução</h4><p class="text-neutral-300 text-sm">"Você responde dúvidas de clientes sobre entrega. Seja direto, gentil e nunca prometa prazo que não está na tabela."</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">O contexto</h4><p class="text-neutral-300 text-sm">A tabela de prazos, as polêÂ­ticas de troca, o nome da loja, o tom da marca ê¢â¬â o terreno em que o agente pisa para decidir.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">O contexto</h4><p class="text-neutral-300 text-sm">A tabela de prazos, as políticas de troca, o nome da loja, o tom da marca — o terreno em que o agente pisa para decidir.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">A tarefa</h4><p class="text-neutral-300 text-sm">A pergunta concreta que chega na hora: "meu pedido 1042 chega quando?". InstruêÂ§êÂ£o + contexto + tarefa = resposta certa.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">A tarefa</h4><p class="text-neutral-300 text-sm">A pergunta concreta que chega na hora: "meu pedido 1042 chega quando?". Instrução + contexto + tarefa = resposta certa.</p></div>
 </div>
 </div>
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> Dica prêÂ¡tica</h3>
-<p class="text-neutral-300 text-sm">Quando um agente responde "errado", quase sempre nêÂ£o êÂ© a instruêÂ§êÂ£o ê¢â¬â êÂ© o contexto que faltou. Antes de reescrever a instruêÂ§êÂ£o, pergunte: ele tinha a informaêÂ§êÂ£o necessêÂ¡ria em mêÂ£os para acertar?</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> Dica prática</h3>
+<p class="text-neutral-300 text-sm">Quando um agente responde "errado", quase sempre não é a instrução — é o contexto que faltou. Antes de reescrever a instrução, pergunte: ele tinha a informação necessária em mãos para acertar?</p>
 </div>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">InstruêÂ§êÂ£o</div><div class="text-xs text-neutral-400">o que fazer</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Instrução</div><div class="text-xs text-neutral-400">o que fazer</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Contexto</div><div class="text-xs text-neutral-400">o terreno</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Tarefa</div><div class="text-xs text-neutral-400">o pedido da hora</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Os trêÂªs</div><div class="text-xs text-neutral-400">= resposta certa</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Os três</div><div class="text-xs text-neutral-400">= resposta certa</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- TêâPICO 4 -->
-<section class="mb-16" data-ARCKHÉ-module="2-3" data-ARCKHÉ-topic="modulo-2-3#topico-4" data-ARCKHÉ-track="2" id="topico-4">
+<!-- TÓPICO 4 -->
+<section class="mb-16" data-inema-module="2-3" data-inema-topic="modulo-2-3#topico-4" data-inema-track="2" id="topico-4">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Â  MemêÂ³ria e regras do agente</h2>
+<h2 class="text-2xl font-bold">🧠 Memória e regras do agente</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t4-p1">AlêÂ©m de instruêÂ§êÂ£o e contexto, um bom agente tem <strong class="text-blue-400">memêÂ³ria</strong> (o que ele lembra da conversa ou do histêÂ³rico) e <strong class="text-blue-400">regras e limites</strong> (o que ele pode e o que nunca deve fazer). A memêÂ³ria evita que o cliente repita tudo a cada mensagem. As regras protegem a empresa: um agente sem limites êÂ© um risco. êâ° aqui que se escreve a "ficha" do agente ê¢â¬â e ela cabe em poucas linhas de chave:valor.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t4-p1">Além de instrução e contexto, um bom agente tem <strong class="text-blue-400">memória</strong> (o que ele lembra da conversa ou do histórico) e <strong class="text-blue-400">regras e limites</strong> (o que ele pode e o que nunca deve fazer). A memória evita que o cliente repita tudo a cada mensagem. As regras protegem a empresa: um agente sem limites é um risco. É aqui que se escreve a "ficha" do agente — e ela cabe em poucas linhas de chave:valor.</p>
 <!-- mono/code box: ficha de um agente em chave:valor #1 -->
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-6">
 <h3 class="text-sm font-semibold text-neutral-400 uppercase tracking-wide mb-3">Ficha de um agente (chave:valor)</h3>
 <div class="font-mono text-sm text-neutral-300 space-y-1.5 bg-dark-900/60 rounded-lg p-4 border border-dark-700">
 <div><span class="text-blue-400">nome:</span> agente_de_entregas</div>
-<div><span class="text-blue-400">trabalho:</span> responder dêÂºvidas sobre status de entrega</div>
-<div><span class="text-blue-400">contexto:</span> tabela de prazos + polêÂ­tica de troca</div>
-<div><span class="text-blue-400">memoria:</span> nêÂºmero do pedido jêÂ¡ informado na conversa</div>
+<div><span class="text-blue-400">trabalho:</span> responder dúvidas sobre status de entrega</div>
+<div><span class="text-blue-400">contexto:</span> tabela de prazos + política de troca</div>
+<div><span class="text-blue-400">memoria:</span> número do pedido já informado na conversa</div>
 <div><span class="text-blue-400">regras:</span> nunca prometer prazo fora da tabela</div>
-<div><span class="text-blue-400">limites:</span> nêÂ£o cancela pedido; encaminha ao humano</div>
+<div><span class="text-blue-400">limites:</span> não cancela pedido; encaminha ao humano</div>
 <div><span class="text-blue-400">sucesso:</span> cliente sabe quando recebe, sem abrir chamado</div>
 </div>
-<p class="text-xs text-neutral-500 mt-3">Ficha ilustrativa ê¢â¬â toda peêÂ§a do agente cabe em uma linha. MemêÂ³ria e contexto sêÂ£o aprofundados no MêÂ³dulo 2.5.</p>
+<p class="text-xs text-neutral-500 mt-3">Ficha ilustrativa — toda peça do agente cabe em uma linha. Memória e contexto são aprofundados no Módulo 2.5.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Â§Â </span> A memêÂ³ria</h4>
-<p class="text-neutral-300 text-sm">O que o agente carrega entre uma mensagem e outra: o nome do cliente, o pedido em questêÂ£o, o que jêÂ¡ foi dito. Sem isso, ele "esquece" e o cliente repete tudo.</p>
+<h4 class="font-bold text-blue-400 mb-3 flex items-center"><span class="mr-2">🧠</span> A memória</h4>
+<p class="text-neutral-300 text-sm">O que o agente carrega entre uma mensagem e outra: o nome do cliente, o pedido em questão, o que já foi dito. Sem isso, ele "esquece" e o cliente repete tudo.</p>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê¢âºâ</span> As regras e limites</h4>
-<p class="text-neutral-300 text-sm">As linhas que o agente nunca cruza: nêÂ£o inventar dados, nêÂ£o prometer o que nêÂ£o cumpre, nêÂ£o agir fora da sua alêÂ§ada. O "nêÂ£o" protege tanto quanto o "sim".</p>
+<h4 class="font-bold text-blue-400 mb-3 flex items-center"><span class="mr-2">⛔</span> As regras e limites</h4>
+<p class="text-neutral-300 text-sm">As linhas que o agente nunca cruza: não inventar dados, não prometer o que não cumpre, não agir fora da sua alçada. O "não" protege tanto quanto o "sim".</p>
 </div>
 </div>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">MemêÂ³ria</div><div class="text-xs text-neutral-400">o que lembra</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Memória</div><div class="text-xs text-neutral-400">o que lembra</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Regras</div><div class="text-xs text-neutral-400">o que pode</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Limites</div><div class="text-xs text-neutral-400">o que nunca</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Ficha</div><div class="text-xs text-neutral-400">cabe em linhas</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- TêâPICO 5 -->
-<section class="mb-16" data-ARCKHÉ-module="2-3" data-ARCKHÉ-topic="modulo-2-3#topico-5" data-ARCKHÉ-track="2" id="topico-5">
+<!-- TÓPICO 5 -->
+<section class="mb-16" data-inema-module="2-3" data-inema-topic="modulo-2-3#topico-5" data-inema-track="2" id="topico-5">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span>
-<h2 class="text-2xl font-bold">ê¢Åâ¦ CritêÂ©rios de sucesso</h2>
+<h2 class="text-2xl font-bold">✅ Critérios de sucesso</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t5-p1">Como vocêÂª sabe se um agente estêÂ¡ fazendo um bom trabalho? VocêÂª precisa de um <strong class="text-blue-400">critêÂ©rio de sucesso</strong>: uma frase clara que diz o que êÂ© "deu certo" para aquele agente. Sem critêÂ©rio, qualquer resposta parece aceitêÂ¡vel e vocêÂª nunca sabe se vale melhorar. Com critêÂ©rio, vocêÂª consegue testar, comparar e evoluir o agente ê¢â¬â e dizer com seguranêÂ§a se ele estêÂ¡ pronto ou nêÂ£o.</p>
-<!-- grid bom/ruim de critêÂ©rio (ê¢Åâ/ê¢Åâ) -->
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t5-p1">Como você sabe se um agente está fazendo um bom trabalho? Você precisa de um <strong class="text-blue-400">critério de sucesso</strong>: uma frase clara que diz o que é "deu certo" para aquele agente. Sem critério, qualquer resposta parece aceitável e você nunca sabe se vale melhorar. Com critério, você consegue testar, comparar e evoluir o agente — e dizer com segurança se ele está pronto ou não.</p>
+<!-- grid bom/ruim de critério (✓/✗) -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6">
-<h4 class="font-bold text-red-400 mb-4">ê¢Åâ CritêÂ©rio vago</h4>
+<h4 class="font-bold text-red-400 mb-4">✗ Critério vago</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"O agente responde bem"</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>"O cliente fica satisfeito"</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>NêÂ£o dêÂ¡ para medir</span></li>
-<li class="flex items-start space-x-2"><span class="text-red-400">ê¢Åâ</span><span>Cada pessoa avalia diferente</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"O agente responde bem"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>"O cliente fica satisfeito"</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Não dá para medir</span></li>
+<li class="flex items-start space-x-2"><span class="text-red-400">✗</span><span>Cada pessoa avalia diferente</span></li>
 </ul>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6">
-<h4 class="font-bold text-blue-400 mb-4">ê¢Åâ CritêÂ©rio claro</h4>
+<h4 class="font-bold text-blue-400 mb-4">✓ Critério claro</h4>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>"Responde o status correto do pedido"</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>"Sem abrir chamado para o humano"</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>DêÂ¡ para verificar caso a caso</span></li>
-<li class="flex items-start space-x-2"><span class="text-blue-400">ê¢Åâ</span><span>Todo mundo concorda no que êÂ© "deu certo"</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>"Responde o status correto do pedido"</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>"Sem abrir chamado para o humano"</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Dá para verificar caso a caso</span></li>
+<li class="flex items-start space-x-2"><span class="text-blue-400">✓</span><span>Todo mundo concorda no que é "deu certo"</span></li>
 </ul>
 </div>
 </div>
 <div class="bg-gradient-to-br from-blue-900/30 to-dark-800 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">ê°Å¸Å½Â¯</span> O critêÂ©rio vem antes de medir</h3>
-<p class="text-neutral-300">No Dia 3 a gente mede resultado de verdade. Mas a mediêÂ§êÂ£o sêÂ³ funciona se o critêÂ©rio foi escrito antes. Definir "o que êÂ© sucesso para este agente" êÂ© parte do desenho ê¢â¬â nêÂ£o algo que se descobre depois.</p>
+<h3 class="text-lg font-semibold text-blue-400 mb-3 flex items-center"><span class="mr-2">🎯</span> O critério vem antes de medir</h3>
+<p class="text-neutral-300">No Dia 3 a gente mede resultado de verdade. Mas a medição só funciona se o critério foi escrito antes. Definir "o que é sucesso para este agente" é parte do desenho — não algo que se descobre depois.</p>
 </div>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">CritêÂ©rio</div><div class="text-xs text-neutral-400">o que êÂ© "deu certo"</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Claro</div><div class="text-xs text-neutral-400">dêÂ¡ para verificar</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Vago</div><div class="text-xs text-neutral-400">ninguêÂ©m mede</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Critério</div><div class="text-xs text-neutral-400">o que é "deu certo"</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Claro</div><div class="text-xs text-neutral-400">dá para verificar</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Vago</div><div class="text-xs text-neutral-400">ninguém mede</div></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Antes</div><div class="text-xs text-neutral-400">de medir</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- TêâPICO 6 -->
-<section class="mb-16" data-ARCKHÉ-module="2-3" data-ARCKHÉ-topic="modulo-2-3#topico-6" data-ARCKHÉ-track="2" id="topico-6">
+<!-- TÓPICO 6 -->
+<section class="mb-16" data-inema-module="2-3" data-inema-topic="modulo-2-3#topico-6" data-inema-track="2" id="topico-6">
 <div class="flex items-start justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Â­ Qual intenêÂ§êÂ£o o agente realiza</h2>
+<h2 class="text-2xl font-bold">🧭 Qual intenção o agente realiza</h2>
 </div>
-<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-doubt-toggle="" title="Marcar dêÂºvida neste têÂ³pico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">DêÂºvida</span></button>
+<button aria-pressed="false" class="flex-shrink-0 inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Dúvida</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-3-t6-p1">Aqui fecha o mêÂ³dulo com a pergunta que vem antes de tudo: <strong class="text-blue-400">qual intenêÂ§êÂ£o esse agente realiza?</strong> NêÂ£o comece criando o agente; comece pela intenêÂ§êÂ£o que ele serve. A intenêÂ§êÂ£o do sistema (a alma, do 2.1) se desdobra em serviêÂ§os, e cada serviêÂ§o em agentes. Cada agente êÂ© a ponta fina de uma intenêÂ§êÂ£o maior. Se vocêÂª nêÂ£o consegue dizer qual intenêÂ§êÂ£o um agente realiza, esse agente provavelmente nêÂ£o deveria existir.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-3-t6-p1">Aqui fecha o módulo com a pergunta que vem antes de tudo: <strong class="text-blue-400">qual intenção esse agente realiza?</strong> Não comece criando o agente; comece pela intenção que ele serve. A intenção do sistema (a alma, do 2.1) se desdobra em serviços, e cada serviço em agentes. Cada agente é a ponta fina de uma intenção maior. Se você não consegue dizer qual intenção um agente realiza, esse agente provavelmente não deveria existir.</p>
 <!-- tip box #2 -->
 <div class="bg-primary/10 rounded-xl border border-primary/40 p-6 mb-6">
-<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">ê°Å¸âÂ¡</span> A pergunta antes da ferramenta</h3>
-<p class="text-neutral-300 text-sm">A tentaêÂ§êÂ£o êÂ© comeêÂ§ar perguntando "que agente eu crio?". O arquiteto de intenêÂ§êÂ£o comeêÂ§a por "qual intenêÂ§êÂ£o eu preciso realizar?" ê¢â¬â e sêÂ³ entêÂ£o o agente aparece como consequêÂªncia natural. A intenêÂ§êÂ£o êÂ© a causa; o agente êÂ© o efeito.</p>
+<h3 class="text-lg font-semibold text-primary mb-3 flex items-center"><span class="mr-2">💡</span> A pergunta antes da ferramenta</h3>
+<p class="text-neutral-300 text-sm">A tentação é começar perguntando "que agente eu crio?". O arquiteto de intenção começa por "qual intenção eu preciso realizar?" — e só então o agente aparece como consequência natural. A intenção é a causa; o agente é o efeito.</p>
 </div>
-<!-- timeline #2: intenêÂ§êÂ£o desce atêÂ© o agente -->
+<!-- timeline #2: intenção desce até o agente -->
 <div class="space-y-4 mb-6">
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">1</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">A intenêÂ§êÂ£o</h4><p class="text-neutral-300 text-sm">"Quero que nenhum cliente fique sem resposta sobre sua entrega." êâ° a dor que justifica o sistema.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">A intenção</h4><p class="text-neutral-300 text-sm">"Quero que nenhum cliente fique sem resposta sobre sua entrega." É a dor que justifica o sistema.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">2</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">O serviêÂ§o</h4><p class="text-neutral-300 text-sm">Atendimento sobre entregas ê¢â¬â o departamento que atende essa intenêÂ§êÂ£o.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">O serviço</h4><p class="text-neutral-300 text-sm">Atendimento sobre entregas — o departamento que atende essa intenção.</p></div>
 </div>
 <div class="flex items-start space-x-4">
 <div class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-500/20 flex items-center justify-center"><span class="text-blue-400 font-bold">3</span></div>
-<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">O agente</h4><p class="text-neutral-300 text-sm">O agente_de_entregas ê¢â¬â a ponta fina que realiza, na prêÂ¡tica, aquela intenêÂ§êÂ£o, com sua ficha completa.</p></div>
+<div class="flex-1 bg-dark-800 rounded-xl p-5 border border-dark-600"><h4 class="font-semibold text-neutral-100 mb-1">O agente</h4><p class="text-neutral-300 text-sm">O agente_de_entregas — a ponta fina que realiza, na prática, aquela intenção, com sua ficha completa.</p></div>
 </div>
 </div>
 <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-6 mb-6">
-<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">ê°Å¸Â§Â¾</span> O checklist de um agente saudêÂ¡vel</h3>
+<h3 class="text-lg font-semibold text-blue-400 mb-4 flex items-center"><span class="mr-2">🧾</span> O checklist de um agente saudável</h3>
 <ul class="space-y-3 text-neutral-300 text-sm">
-<li><strong class="text-neutral-100">Tem uma intenêÂ§êÂ£o clara</strong> que justifica sua existêÂªncia.</li>
-<li><strong class="text-neutral-100">Tem um trabalho sêÂ³</strong> ê¢â¬â descreve-se em uma frase.</li>
-<li><strong class="text-neutral-100">Tem instruêÂ§êÂ£o, contexto, memêÂ³ria, regras e limites</strong> ê¢â¬â a ficha completa.</li>
-<li><strong class="text-neutral-100">Tem um critêÂ©rio de sucesso</strong> verificêÂ¡vel, escrito antes.</li>
+<li><strong class="text-neutral-100">Tem uma intenção clara</strong> que justifica sua existência.</li>
+<li><strong class="text-neutral-100">Tem um trabalho só</strong> — descreve-se em uma frase.</li>
+<li><strong class="text-neutral-100">Tem instrução, contexto, memória, regras e limites</strong> — a ficha completa.</li>
+<li><strong class="text-neutral-100">Tem um critério de sucesso</strong> verificável, escrito antes.</li>
 </ul>
 </div>
 <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">IntenêÂ§êÂ£o</div><div class="text-xs text-neutral-400">vem antes</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Desdobra</div><div class="text-xs text-neutral-400">em serviêÂ§o ê¢â â agente</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Agente</div><div class="text-xs text-neutral-400">ponta da intenêÂ§êÂ£o</div></div>
-<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Sem intenêÂ§êÂ£o</div><div class="text-xs text-neutral-400">nêÂ£o deveria existir</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Intenção</div><div class="text-xs text-neutral-400">vem antes</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Desdobra</div><div class="text-xs text-neutral-400">em serviço → agente</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Agente</div><div class="text-xs text-neutral-400">ponta da intenção</div></div>
+<div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><div class="text-blue-400 font-bold text-sm mb-1">Sem intenção</div><div class="text-xs text-neutral-400">não deveria existir</div></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button">
-<span aria-hidden="true" class="ARCKHÉ-ico-todo">ê¢ââ¹</span><span aria-hidden="true" class="ARCKHÉ-ico-done">ê¢âÂ</span>
-<span class="ARCKHÉ-label-todo">Marcar como lido</span><span class="ARCKHÉ-label-done">Lido</span>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button">
+<span aria-hidden="true" class="inema-ico-todo">○</span><span aria-hidden="true" class="inema-ico-done">●</span>
+<span class="inema-label-todo">Marcar como lido</span><span class="inema-label-done">Lido</span>
 </button>
 </div>
 </section>
-<!-- CHECAGEM LEVE (opcional, nêÂ£o bloqueia) -->
-<div class="ARCKHÉ-check mt-4 mb-12 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-2-3#q1">
-<p class="font-medium mb-4">Auto-checagem (opcional): qual êÂ© a pergunta que vem ANTES de criar um agente?</p>
-<div class="ARCKHÉ-check-options space-y-2">
-<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Qual ferramenta ou modelo de IA esse agente deve usar?</button>
-<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Qual intenêÂ§êÂ£o esse agente realiza?</button>
-<button class="ARCKHÉ-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Quantos agentes cabem dentro de um êÂºnico serviêÂ§o?</button>
+<!-- CHECAGEM LEVE (opcional, não bloqueia) -->
+<div class="inema-check mt-4 mb-12 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-2-3#q1">
+<p class="font-medium mb-4">Auto-checagem (opcional): qual é a pergunta que vem ANTES de criar um agente?</p>
+<div class="inema-check-options space-y-2">
+<button class="inema-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Qual ferramenta ou modelo de IA esse agente deve usar?</button>
+<button class="inema-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Qual intenção esse agente realiza?</button>
+<button class="inema-check__option block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Quantos agentes cabem dentro de um único serviço?</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
 </div>
 <!-- RESUMO -->
 <section class="mb-8">
 <div class="bg-gradient-to-br from-blue-900/40 via-dark-800 to-dark-800 rounded-xl border border-blue-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½Â¯</span> Resumo do mêÂ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎯</span> Resumo do módulo</h2>
 <div class="space-y-4 mb-8">
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">O que êÂ© um agente</strong><span class="text-neutral-400"> ê¢â¬â um trabalhador do Jarvis que executa o "como" do serviêÂ§o.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Especializado</strong><span class="text-neutral-400"> ê¢â¬â um trabalho cada; vêÂ¡rios agentes pequenos batem um faz-tudo.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">InstruêÂ§êÂ£o e contexto</strong><span class="text-neutral-400"> ê¢â¬â o que fazer mais o terreno; um sem o outro nêÂ£o basta.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">MemêÂ³ria e regras</strong><span class="text-neutral-400"> ê¢â¬â o que lembra e o que nunca faz; a ficha do agente.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">CritêÂ©rios de sucesso</strong><span class="text-neutral-400"> ê¢â¬â "o que êÂ© deu certo", escrito antes de medir.</span></div></div>
-<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">ê¢Åâ</span><div><strong class="text-neutral-100">Qual intenêÂ§êÂ£o realiza</strong><span class="text-neutral-400"> ê¢â¬â a pergunta vem antes; a intenêÂ§êÂ£o êÂ© a causa, o agente o efeito.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">O que é um agente</strong><span class="text-neutral-400"> — um trabalhador do Jarvis que executa o "como" do serviço.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Especializado</strong><span class="text-neutral-400"> — um trabalho cada; vários agentes pequenos batem um faz-tudo.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Instrução e contexto</strong><span class="text-neutral-400"> — o que fazer mais o terreno; um sem o outro não basta.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Memória e regras</strong><span class="text-neutral-400"> — o que lembra e o que nunca faz; a ficha do agente.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Critérios de sucesso</strong><span class="text-neutral-400"> — "o que é deu certo", escrito antes de medir.</span></div></div>
+<div class="flex items-start space-x-3"><span class="text-blue-400 mt-1">✓</span><div><strong class="text-neutral-100">Qual intenção realiza</strong><span class="text-neutral-400"> — a pergunta vem antes; a intenção é a causa, o agente o efeito.</span></div></div>
 </div>
 <div class="bg-dark-800/50 rounded-lg p-4 mb-8">
-<h3 class="font-semibold text-blue-400 mb-2">PrêÂ³ximo mêÂ³dulo:</h3>
-<p class="text-neutral-300">2.4 ê¢â¬â Habilidades: o que cada agente sabe fazer, na prêÂ¡tica.</p>
+<h3 class="font-semibold text-blue-400 mb-2">Próximo módulo:</h3>
+<p class="text-neutral-300">2.4 — Habilidades: o que cada agente sabe fazer, na prática.</p>
 </div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">ê¢â Â Voltar para o Dia 2</a>
-<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-4.html">PrêÂ³ximo: 2.4 Habilidades ê¢â â</a>
+<a class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="index.html">← Voltar para o Dia 2</a>
+<a class="flex-1 text-center px-6 py-3 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-500 transition-colors" href="modulo-2-4.html">Próximo: 2.4 Habilidades →</a>
 </div>
 </div>
 </section>
 </main>
 <!-- TOC STICKY + SCROLLSPY -->
 <aside class="hidden lg:block">
-<nav aria-label="êÂndice do mêÂ³dulo" class="sticky top-20 self-start text-sm" data-ARCKHÉ-toc="">
-<p class="text-neutral-400 mb-3 font-medium">Nesta pêÂ¡gina <span class="text-neutral-500" data-ARCKHÉ-section-counter=""></span></p>
+<nav aria-label="Índice do módulo" class="sticky top-20 self-start text-sm" data-inema-toc="">
+<p class="text-neutral-400 mb-3 font-medium">Nesta página <span class="text-neutral-500" data-inema-section-counter=""></span></p>
 <ol class="space-y-2 border-l border-dark-600 pl-4">
-<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-1">1. O que êÂ© um agente</a></li>
+<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-1">1. O que é um agente</a></li>
 <li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-2">2. Especializado</a></li>
-<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-3">3. InstruêÂ§êÂ£o e contexto</a></li>
-<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-4">4. MemêÂ³ria e regras</a></li>
-<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-5">5. CritêÂ©rios de sucesso</a></li>
-<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-6">6. Qual intenêÂ§êÂ£o realiza</a></li>
+<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-3">3. Instrução e contexto</a></li>
+<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-4">4. Memória e regras</a></li>
+<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-5">5. Critérios de sucesso</a></li>
+<li><a class="toc-link text-neutral-400 hover:text-blue-400 transition-colors" href="#topico-6">6. Qual intenção realiza</a></li>
 </ol>
 </nav>
 </aside>
 </div>
 <footer class="border-t border-dark-600 py-8">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm">
-<p>Arquitetura de IntenêÂ§êÂ£o da IA êÂ· MêÂ©todo JARVIS ê¢â¬â Dia 2 êÂ· MêÂ³dulo 2.3</p>
+<p>Arquitetura de Intenção da IA · Método JARVIS — Dia 2 · Módulo 2.3</p>
 </div>
 </footer>
 <!-- learn.js + init + checagem -->
 <script src="../../assets/learn.js"></script>
 <script>
-    if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
-      window.ARCKHÉ.init();
-      if (ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-2-3#q1', {
+    if (window.ARCKHÉ AI && typeof window.ARCKHÉ AI.init === 'function') {
+      window.ARCKHÉ AI.init();
+      if (ARCKHÉ AI.registerCheck) {
+        ARCKHÉ AI.registerCheck('modulo-2-3#q1', {
           answer: 1,
           explain: {
-            0: 'Ainda nêÂ£o ê¢â¬â a ferramenta êÂ© detalhe. A pergunta de arquiteto vem antes da ferramenta.',
-            1: 'Isso. Comece pela intenêÂ§êÂ£o que o agente serve; o agente êÂ© consequêÂªncia dela.',
-            2: 'Importa, mas êÂ© desenho posterior. Primeiro a intenêÂ§êÂ£o, depois quantos agentes ela exige.'
+            0: 'Ainda não — a ferramenta é detalhe. A pergunta de arquiteto vem antes da ferramenta.',
+            1: 'Isso. Comece pela intenção que o agente serve; o agente é consequência dela.',
+            2: 'Importa, mas é desenho posterior. Primeiro a intenção, depois quantos agentes ela exige.'
           }
         });
       }
