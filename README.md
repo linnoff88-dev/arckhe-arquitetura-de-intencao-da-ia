@@ -25,7 +25,7 @@ técnica e estratégica — onde a IA opera com propósito.
 
 Site estático (HTML + Tailwind via CDN + JavaScript inline), sem build, sem backend.
 
-**Publicado em: https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/**
+**Publicado em: https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/
 
 Ou abra `index.html` localmente.
 
@@ -36,4 +36,4 @@ se o JavaScript falhar, o conteúdo continua legível.
 
 ---
 
-Formato ARCKHÉ AI v2 · [https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia](https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia)
+Formato ARCKHÉ AI v2 · [https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/](https://linnoff88-dev.github.io/arckhe-arquitetura-de-intencao-da-ia/)
